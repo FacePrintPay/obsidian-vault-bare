@@ -1,0 +1,14 @@
+{
+  "repo": "FacePrintPay/obsidian-vault-bare",
+  "stack": [
+    ".sample(14)",
+    ".json(5)",
+    "no_ext(4)",
+    ".md(3)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 obsidian-vault-bare.git | Constellation-25",
+  "file_count": 36,
+  "gh_pages_url": "https://faceprintpay.github.io/obsidian-vault-bare/",
+  "total_recall_matches": [],
+  "synced_at": "2026-12-21T21:24:44.044481"
+}
